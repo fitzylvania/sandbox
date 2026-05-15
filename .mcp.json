@@ -1,9 +1,9 @@
 {
   "mcpServers": {
     "databricks": {
-      "command": "${CLAUDE_PROJECT_DIR}/.ai-dev-kit/.venv/bin/python",
+      "command": "/home/user/sandbox/.ai-dev-kit/.venv/bin/python",
       "args": [
-        "${CLAUDE_PROJECT_DIR}/.ai-dev-kit/repo/databricks-mcp-server/run_server.py"
+        "/home/user/sandbox/.ai-dev-kit/repo/databricks-mcp-server/run_server.py"
       ],
       "defer_loading": true,
       "env": {
