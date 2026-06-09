@@ -9,6 +9,15 @@
             "timeout": 300
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PROJECT_DIR}/.ai-dev-kit/repo/.claude-plugin/check_update.sh\"",
+            "timeout": 5
+          }
+        ]
       }
     ]
   }
